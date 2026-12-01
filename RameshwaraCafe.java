@@ -59,11 +59,11 @@ public class RameshwaraCafe
 
         while (occupied < orderTimeStamps.length)
         {
-            while (occupied < orderTimeStamps.length - 1 && orderTimeStamps[occupied] == orderTimeStamps[occupied + 1])
-                occupied++;
+            // while (occupied < orderTimeStamps.length - 1 && orderTimeStamps[occupied] == orderTimeStamps[occupied + 1])
+            //     occupied++;
 
-            while (finished < orderTimeStamps.length - 1 && orderTimeStamps[finished] == orderTimeStamps[finished + 1])
-                finished++;
+            // while (finished < orderTimeStamps.length - 1 && orderTimeStamps[finished] == orderTimeStamps[finished + 1])
+            //     finished++;
 
             if (orderTimeStamps[occupied] <= addTenMinutes(orderTimeStamps[finished]))
             {

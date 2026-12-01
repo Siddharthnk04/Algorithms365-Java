@@ -1,17 +1,28 @@
 public class Recursion 
 {
     //N to 1
-    static void fun(int n)
+    static void nToOne(int n)
     {
         if (n == 0)
             return;
 
         System.out.println(n);
-        fun(n - 1);
+        nToOne(n - 1);
+    }
+
+    // 1 to N
+    static void oneToN(int n)
+    {
+        if (n == 0)
+            return;
+
+        oneToN(n - 1);
+        System.out.println(n);
     }
 
     public static void main(String[] args) 
     {
-        fun(5);
+        nToOne(5);
+        oneToN(5);
     }
 }
